@@ -1,6 +1,7 @@
 {
-  "date": "Thu, 24 Dec 2026 19:19:26 GMT",
-  "allowedBurn": true,
-  "status": "Burn Day with Unrestricted Hours",
+  "date": "Fri, 25 Dec 2026 19:07:27 GMT",
+  "allowedBurn": false,
+  "status": "No Burn Day",
+  "info": "Federal Holiday",
   "source": "arcgis"
 }
