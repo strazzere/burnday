@@ -4641,5 +4641,11 @@
     "status": "No Burn Day",
     "info": "Federal Holiday",
     "source": "arcgis"
+  },
+  {
+    "date": "Sat, 26 Dec 2026 17:53:04 GMT",
+    "allowedBurn": true,
+    "status": "Burn Day with Unrestricted Hours",
+    "source": "arcgis"
   }
 ]
