@@ -4671,5 +4671,11 @@
     "allowedBurn": true,
     "status": "Burn Day with Unrestricted Hours",
     "source": "arcgis"
+  },
+  {
+    "date": "Thu, 31 Dec 2026 20:19:04 GMT",
+    "allowedBurn": true,
+    "status": "Burn Day with Unrestricted Hours",
+    "source": "arcgis"
   }
 ]
