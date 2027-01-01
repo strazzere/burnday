@@ -1,6 +1,6 @@
 {
-  "date": "Thu, 31 Dec 2026 20:19:04 GMT",
-  "allowedBurn": true,
-  "status": "Burn Day with Unrestricted Hours",
+  "date": "Fri, 01 Jan 2027 20:36:59 GMT",
+  "allowedBurn": false,
+  "status": "No Burn Day",
   "source": "arcgis"
 }
